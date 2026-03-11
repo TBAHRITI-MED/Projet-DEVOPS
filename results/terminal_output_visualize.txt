@@ -1,0 +1,14 @@
+Usage: python visualize.py results/results_XXXXXXXX.csv
+
+Cherche le dernier fichier CSV dans results/...
+  Trouvé : results/results_20260311_145328.csv
+📊 36 résultats chargés depuis results/results_20260311_145328.csv
+
+📈 Génération des graphiques...
+  ✅ results/diagnostic_scores.png
+  ✅ results/remediation_scores.png
+  ✅ results/response_times.png
+  ✅ results/command_accuracy.png
+  ✅ results/heatmap_diagnostic.png
+
+✅ Tous les graphiques générés dans results/
